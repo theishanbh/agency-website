@@ -1,26 +1,9 @@
 import Link from "next/link"
 import { ArrowRight } from "lucide-react"
 
-export const metadata = { title: "Projects | The Outworks" }
+import { projects } from "@/lib/projects"
 
-const projects = [
-  {
-    slug: "alto-automation",
-    title: "Alto Automation",
-    client: "Skylets",
-    category: "Automation & Scraping",
-    description:
-      "End-to-end scraping and upload pipeline for the Alto property platform, eliminating days of manual work across hundreds of properties in 15+ UK cities.",
-  },
-  {
-    slug: "future-offshore",
-    title: "Future Offshore",
-    client: "Future Offshore",
-    category: "Web Development",
-    description:
-      "Full corporate web presence for an offshore engineering firm. Designed, built, and deployed to the edge on Cloudflare Workers.",
-  },
-]
+export const metadata = { title: "Projects | The Outworks" }
 
 export default function ProjectsPage() {
   return (
